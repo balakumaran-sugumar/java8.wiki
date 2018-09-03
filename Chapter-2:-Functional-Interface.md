@@ -32,5 +32,28 @@ There are 4 categories of functional interface introduced by Java in Java 8 in p
         
     compareNumberList.sort(compareNumbers);  
 
+# Default and Static Method in interfaces
+
+   `compareNumberList.forEach(System.out::println);`
+
+   Wondered where the "forEach" method came from ? It is not possible to add it to the existing Iterable<E> interface. All the other classes in the Collection framework using the iterable interface need to override the method. In Java 8, interfaces can have a default method having a default behaviour, which is not required to be overriden by the implementing class.
+
+    ** Implementation of the Iterable interface in Java 8  **
+
+    public interface Iterable<E> {
+
+       ...  //usual methods
+
+       default void forEach(Consumer<E> consumer){
+ 
+             for(E e: this){
+                
+                  consumer.accept(e);
+
+            }
+
+       }
+    }
+  
     
  
