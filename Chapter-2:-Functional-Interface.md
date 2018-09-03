@@ -54,6 +54,10 @@ There are 4 categories of functional interface introduced by Java in Java 8 in p
 
        }
     }
+
+Default methods allows changes to the old interface without breaking the existing implementation.
+
+*** Static methods are allowed in Java 8 
   
     
  
