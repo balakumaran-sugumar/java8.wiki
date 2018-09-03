@@ -32,7 +32,7 @@ Type of lambda expression ->
 
 ****************************************************************************************************
   Is lambda an object ->
-### **_NO_**
+### **_A COMPLEX NO_**
 
  - 1.7 and below
 
@@ -56,5 +56,6 @@ Type of lambda expression ->
         }
 
   NOTE:  Using lambda expression in java 8, the new keyword is not used. Hence a new memory block is not allotted. Which makes it less expensive then the older implementation of java.
+         * Lambda is an Object without identity.
 
 *************************************************************************************************
