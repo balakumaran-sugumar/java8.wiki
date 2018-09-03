@@ -20,6 +20,10 @@ There are 4 categories of functional interface introduced by Java in Java 8 in p
   Is Similar to :
 `System.out.println(10)`
 
+  Another way of printing the object in a for loop
+  
+ `compareNumberList.forEach(System.out::println);`
+
   ###  Example 2 ::
 
     Comparator<Integer> compareNumbers = Integer::compare;
