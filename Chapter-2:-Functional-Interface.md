@@ -1,4 +1,4 @@
-# Predefined Functional interface 
+# Predefined Functional Interface 
 
 There are 4 categories of functional interface introduced by Java in Java 8 in package java.util.function:
 
