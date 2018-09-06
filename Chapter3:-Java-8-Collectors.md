@@ -31,6 +31,8 @@ What is Stream
 
     Processes the data in <<one pass>> : No need to create intermediatory Collections to hold data
 
+***
+
    ## Building a stream
 
    List<String> stringList = Arrays.asList("Java","Spring","Hadoop","AMQ", "Kafka", "Spark");
