@@ -50,7 +50,8 @@ What is Stream
    Stream<String> filtered = stream.filter(p -> p.length()>3);
    
    filtered.forEach(System.out::println);
-
+ 
+     ** the operation on a stream by another stream is known as intermediatory operation. Streams will not hold any data and they are just declarative body. They promote lazy loading
    
 
  
