@@ -22,5 +22,15 @@ What is Stream
     Can process large amount of data and small amount of data
 
     it also efficiently process the data
-         -> automatically processed it parallel
+         -> automatically processes in parallel
          -> pipelined execution to avoid intermediary computations
+
+    Stream do not hold data!
+
+    Should not change the data while processing it
+
+    Processes the data in <<one pass>> : No need to create intermediatory Collections to hold data
+
+   ## Building a stream
+
+   List<String> stringList = Arrays.asList("Java","Spring","Hadoop","AMQ", "Kafka", "Spark");
