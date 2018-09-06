@@ -21,6 +21,6 @@ What is Stream
 
     Can process large amount of data and small amount of data
 
-    it is also efficiently
+    it also efficiently process the data
          -> automatically processed it parallel
          -> pipelined execution to avoid intermediary computations
