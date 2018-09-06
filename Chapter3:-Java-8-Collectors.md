@@ -37,13 +37,13 @@ What is Stream
 
    List<String> stringList = Arrays.asList("Java","Spring","Hadoop","AMQ", "Kafka", "Spark");
    
-   Creating a Stream ::
+   ### Creating a Stream
    
    Stream<String> stream = stringList.stream();
    
    stream.forEach(System.out::println); //this will pring the list data
      
-   ## Filtering a Stream
+   ### Filtering a Stream
    
    Stream<String> stream = Stream.of("One", "Two", "Three", "Four", "Five");
    
