@@ -43,7 +43,7 @@ What is Stream
    
    stream.forEach(System.out::println); //this will pring the list data
      
-   ## Filtering a Stream ::
+   ## Filtering a Stream
    
    Stream<String> stream = Stream.of("One", "Two", "Three", "Four", "Five");
    
